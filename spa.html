@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="meta.spa.title">Le Spa, j&#x27;Adore ! · Piscine, hammam, sauna, grotte de sel · Spa privatisable à Paris 17e</title>
+<meta name="description" content="Piscine de 11 m chauffée à 30 °C, hammam, sauna en cèdre rouge, grotte de sel, douches Sensory Sky. Ouvert tous les jours de 10h à 22h, privatisable la nuit à deux." data-i18n-attr="content:meta.spa.desc">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#070609">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paris j'Adore Hotel &amp; Spa">
+<meta property="og:title" content="Le Spa, j&#x27;Adore ! · Piscine, hammam, sauna, grotte de sel · Spa privatisable à Paris 17e">
+<meta property="og:description" content="Piscine de 11 m chauffée à 30 °C, hammam, sauna en cèdre rouge, grotte de sel, douches Sensory Sky. Ouvert tous les jours de 10h à 22h, privatisable la nuit à deux.">
+<meta property="og:image" content="https://vbarbanneau.github.io/concept-hotels-paris/paris-jadore/assets/img/web/og-paris-jadore.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/web/monogramme-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/web/monogramme-192.png">
+<link rel="apple-touch-icon" href="assets/img/web/monogramme-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Jost:wght@300..500&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('pja-concept')==='ok')document.documentElement.classList.add('no-concept')}catch(e){}</script>
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="spa">
+<a class="skip" href="#contenu" data-i18n="a11y.skip">Aller au contenu</a>
+<div class="concept" id="concept">
+  <p><span data-i18n="concept.text">Concept de refonte, site non officiel. Le site officiel de l’hôtel :</span> <a href="https://www.hotelparisjadore.com/" rel="noopener">hotelparisjadore.com</a></p>
+  <button type="button" class="concept__close" aria-label="Fermer l&#x27;avertissement" data-i18n-attr="aria-label:concept.close">×</button>
+</div>
+<header class="hd" id="hd">
+  <button class="hd__menu" type="button" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><span class="burger" aria-hidden="true"></span><span class="hd__menu-label" data-i18n="nav.menu">Menu</span><span class="visually-hidden" data-i18n="nav.menu.open">Ouvrir le menu</span></button>
+  <a class="hd__logo" href="index.html" aria-label="Paris j&#x27;Adore Hotel &amp; Spa, accueil" data-i18n-attr="aria-label:nav.logo"><img src="assets/img/logo-monogramme-or.png" width="40" height="40" alt=""><span class="hd__name" aria-hidden="true">Paris j’Adore<small>Hotel &amp; Spa</small></span></a>
+  <nav class="hd__nav" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.aria"><ul><li><a href="chambres.html"><span data-i18n="nav.short.chambres">Chambres</span></a></li><li><a href="spa.html" aria-current="page"><span data-i18n="nav.short.spa">Spa</span></a></li><li><a href="restaurant.html"><span data-i18n="nav.short.restaurant">Restaurant</span></a></li><li><a href="experiences.html"><span data-i18n="nav.short.experiences">Expériences</span></a></li><li><a href="infos.html"><span data-i18n="nav.short.infos">Infos</span></a></li></ul></nav>
+  <form class="book" id="book" action="https://app.mews.com/distributor/a4704c11-e44e-4046-9925-42c31bd6b5d6" method="get" target="_blank" rel="noopener" aria-label="Réserver une chambre" data-i18n-attr="aria-label:book.aria">
+    <input type="hidden" name="language" value="fr-FR">
+    <input type="hidden" name="currency" value="EUR">
+    <input type="hidden" name="mewsAdultCount" value="2">
+    <label class="book__f"><span data-i18n="book.start">Arrivée</span><input type="date" name="mewsStart" id="book-start"></label>
+    <label class="book__f"><span data-i18n="book.end">Départ</span><input type="date" name="mewsEnd" id="book-end"></label>
+    <p class="book__guests" data-i18n="book.guests">2 adultes</p>
+    <button class="btn btn--gold book__go" type="submit"><span data-i18n="book.go">Réserver</span><small data-i18n="book.go.sub">2 adultes</small><span class="visually-hidden" data-i18n="book.hint">(ouvre le moteur de réservation officiel dans un nouvel onglet)</span></button>
+    <p class="book__msg" id="book-msg" role="status"></p>
+  </form>
+  <button class="lang" type="button" id="lang" lang="en" aria-label="English version">EN</button>
+</header>
+<dialog class="menu" id="menu" aria-label="Menu" data-i18n-attr="aria-label:nav.menu">
+  <div class="menu__inner">
+    <div class="menu__top">
+      <a class="hd__logo" href="index.html"><img src="assets/img/logo-monogramme-or.png" width="40" height="40" alt=""><span class="hd__name">Paris j’Adore<small>Hotel &amp; Spa</small></span></a>
+      <button type="button" class="menu__close" data-close aria-label="Fermer le menu" data-i18n-attr="aria-label:nav.close">×</button>
+    </div>
+    <nav aria-label="Navigation principale" data-i18n-attr="aria-label:nav.aria"><ul><li><a href="index.html"><span data-i18n="nav.home">Accueil</span></a></li><li><a href="chambres.html"><span data-i18n="nav.chambres">Chambres</span><small data-i18n="nav.chambres.sub">Chambres</small></a></li><li><a href="spa.html" aria-current="page"><span data-i18n="nav.spa">Spa</span><small data-i18n="nav.spa.sub">Spa</small></a></li><li><a href="restaurant.html"><span data-i18n="nav.restaurant">Restaurant & bar</span><small data-i18n="nav.restaurant.sub">Restaurant</small></a></li><li><a href="experiences.html"><span data-i18n="nav.experiences">Expériences</span><small data-i18n="nav.experiences.sub">Expériences</small></a></li><li><a href="infos.html"><span data-i18n="nav.infos">Infos pratiques</span><small data-i18n="nav.infos.sub">Infos</small></a></li></ul></nav>
+    <div class="menu__foot">
+      <p>7 rue Beudant, 75017 Paris<br><a href="tel:+33153300300">+33 1 53 300 300</a> · <a href="mailto:emotions@hotelparisjadore.com">emotions@hotelparisjadore.com</a></p>
+      <p class="sig" lang="en">Pleasure is the ultimate rebellion</p>
+    </div>
+  </div>
+</dialog>
+<main id="contenu" tabindex="-1">
+
+<section class="pagehead pagehead--native" aria-labelledby="page-title">
+  <div class="hero__media" aria-hidden="true"><img src="assets/img/web/spa-piscine-11m-01-1300.webp" width="1300" height="867" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="bubbles" aria-hidden="true"><i style="--l:43%;--s:6px;--d:17s;--w:-20s"></i><i style="--l:8%;--s:5px;--d:19s;--w:-3s"></i><i style="--l:48%;--s:13px;--d:11s;--w:-16s"></i><i style="--l:29%;--s:4px;--d:12s;--w:-13s"></i><i style="--l:55%;--s:5px;--d:14s;--w:-2s"></i><i style="--l:72%;--s:10px;--d:11s;--w:-18s"></i><i style="--l:17%;--s:7px;--d:21s;--w:-20s"></i><i style="--l:76%;--s:4px;--d:20s;--w:-18s"></i><i style="--l:52%;--s:4px;--d:14s;--w:-1s"></i><i style="--l:73%;--s:6px;--d:15s;--w:-13s"></i></div>
+  <div class="hero__inner">
+    <p class="eyebrow">Le Spa, j’Adore !</p>
+    <h1 class="display" id="page-title" data-i18n="spa.title">Abandonnez-vous <em>au plaisir des sens</em></h1>
+    <p class="lead" data-i18n="spa.lead">« Ambiance feutrée, cadre intimiste, senteurs envoûtantes : abandonnez-vous au plaisir des sens. Ici, seul l’instant présent compte »</p>
+    <div class="btn-row"><a class="btn btn--gold" href="https://lespajadore.chidesk.com/" target="_blank" rel="noopener"><span data-i18n="spa.book">Réserver le spa en ligne</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a><a class="btn" href="#tarifs"><span data-i18n="spa.see.prices">La carte des soins</span></a></div>
+  </div>
+</section>
+<section class="section section--tight" aria-labelledby="facts-spa">
+  <div class="wrap">
+    <h2 class="eyebrow" id="facts-spa" data-i18n="spa.facts">L’essentiel</h2>
+    <ul class="facts" style="margin-top:0">
+      <li data-i18n="spa.f1">Tous les jours, de 10h à 22h</li>
+      <li data-i18n="spa.f2">Adultes uniquement, 18 ans et plus</li>
+      <li data-i18n="spa.f3">Ouvert aux visiteurs : accès de 2 heures</li>
+      <li data-i18n="spa.f4">Privatisation nocturne à deux</li>
+      <li data-i18n="spa.f5">Peignoir, serviette, chaussons et casier fournis</li>
+    </ul>
+  </div>
+</section>
+<section class="section" aria-labelledby="temps-title" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="spa.temps.eyebrow">Le parcours</p>
+    <h2 class="h2" id="temps-title" data-i18n="spa.temps.title">De la glace pilée <em>à 90 °C</em></h2>
+    <ul class="temps"><li class="reveal" style="--c1:#e8f6fb;--c2:#8fd0e6"><p class="temps__deg" aria-hidden="true">Glace</p><h3 data-i18n="spa.t.glace">Fontaine de glace</h3><p data-i18n="spa.t.glace.p">« Alternez sauna/hammam et glace pilée afin de réactiver votre circulation sanguine »</p></li><li class="reveal" style="--c1:#9fe6e9;--c2:#2aa3ad"><p class="temps__deg" aria-hidden="true">30 °C</p><h3 data-i18n="spa.t.piscine">Piscine de 11 mètres</h3><p data-i18n="spa.t.piscine.p">Chauffée à 30 degrés toute l’année, avec un jacuzzi à débordement.</p></li><li class="reveal" style="--c1:#f3e9da;--c2:#c9b08a"><p class="temps__deg" aria-hidden="true">45 °C</p><h3 data-i18n="spa.t.hammam">Hammam</h3><p data-i18n="spa.t.hammam.p">Chaleur humide et vapeurs d’huile essentielle d’eucalyptus. « Lieu de relaxation par excellence »</p></li><li class="reveal" style="--c1:#f6b26b;--c2:#b4432a"><p class="temps__deg" aria-hidden="true">90 °C</p><h3 data-i18n="spa.t.sauna">Sauna</h3><p data-i18n="spa.t.sauna.p">Chaleur sèche dans un sauna en cèdre rouge.</p></li></ul>
+    <div class="panels" style="margin-top:1rem">
+      <div class="panel reveal"><h3 data-i18n="spa.salt.t">Grotte de sel</h3><p class="muted" data-i18n="spa.salt.p">Murs en sel de l’Himalaya, chromothérapie et halothérapie. « …aux vertus sédatives et purificatrices en sirotant un délicieux cocktail »</p></div>
+      <div class="panel reveal"><h3 data-i18n="spa.sky.t">Douches Sensory Sky</h3><p class="muted" data-i18n="spa.sky.p">« Bien plus qu’une douche, une expérience sensorielle globale » : trois scénarios qui jouent sur la pression, la température, les senteurs et la lumière.</p></div>
+      <div class="panel reveal"><h3 data-i18n="spa.soins.t">Soins</h3><p class="muted" data-i18n="spa.soins.p">Une salle de massage Vichy pour le soin Signature sous douche à affusion, et deux salles de soins.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section section--tight" aria-label="Le spa en images" data-i18n-attr="aria-label:spa.gallery" style="padding-top:0">
+  <div class="wrap"><div class="mosaic"><figure class="reveal"><img src="assets/img/web/spa-grotte-de-sel-01-800.webp" srcset="assets/img/web/spa-grotte-de-sel-01-800.webp 800w, assets/img/web/spa-grotte-de-sel-01-1300.webp 1300w" sizes="(min-width: 900px) 25vw, 50vw" width="1300" height="867" alt="La grotte de sel : murs de sel de l&#x27;Himalaya éclairés en orange, poufs en forme de cœur" data-i18n-attr="alt:spa.m0.alt" loading="lazy" decoding="async"><figcaption data-i18n="spa.m0">Grotte de sel</figcaption></figure><figure class="reveal"><img src="assets/img/web/spa-hammam-marbre-01-800.webp" srcset="assets/img/web/spa-hammam-marbre-01-800.webp 800w, assets/img/web/spa-hammam-marbre-01-1300.webp 1300w" sizes="(min-width: 900px) 25vw, 50vw" width="1300" height="867" alt="Le hammam en marbre blanc, bandeau lumineux au sol" data-i18n-attr="alt:spa.m1.alt" loading="lazy" decoding="async"><figcaption data-i18n="spa.m1">Hammam</figcaption></figure><figure class="reveal"><img src="assets/img/web/spa-sauna-cedre-01-800.webp" srcset="assets/img/web/spa-sauna-cedre-01-800.webp 800w, assets/img/web/spa-sauna-cedre-01-1600.webp 1600w" sizes="(min-width: 900px) 25vw, 50vw" width="1600" height="1067" alt="Le sauna en cèdre rouge et ses pierres de chaleur" data-i18n-attr="alt:spa.m2.alt" loading="lazy" decoding="async"><figcaption data-i18n="spa.m2">Sauna en cèdre rouge</figcaption></figure><figure class="reveal"><img src="assets/img/web/spa-jacuzzi-couple-04-800.webp" srcset="assets/img/web/spa-jacuzzi-couple-04-800.webp 800w, assets/img/web/spa-jacuzzi-couple-04-1300.webp 1300w" sizes="(min-width: 900px) 25vw, 50vw" width="1300" height="867" alt="Un couple dans le jacuzzi du spa, flûtes de champagne à la main" data-i18n-attr="alt:spa.m3.alt" loading="lazy" decoding="async"><figcaption data-i18n="spa.m3">Jacuzzi</figcaption></figure></div></div>
+</section>
+<section class="section" id="nuit" aria-labelledby="nuit-title">
+  <div class="wrap two">
+    <div class="split__media reveal"><img src="assets/img/web/spa-piscine-banquette-02-800.webp" srcset="assets/img/web/spa-piscine-banquette-02-800.webp 800w, assets/img/web/spa-piscine-banquette-02-1280.webp 1280w" sizes="(min-width: 900px) 1280px, 100vw" width="1280" height="854" alt="La piscine du spa en vue large, sa banquette violette et la lumière de la coupole" data-i18n-attr="alt:spa.night.img" loading="lazy" decoding="async"></div>
+    <div>
+      <p class="eyebrow" data-i18n="spa.night.eyebrow">Quand l’hôtel s’endort</p>
+      <h2 class="h2" id="nuit-title" data-i18n="spa.night.title">Le spa, <em>rien qu’à deux</em></h2>
+      <p class="lead" data-i18n="spa.night.p">Arrivée à 22h45. Le spa pour vous seuls pendant deux heures, l’eau à 30 °C, la vapeur, le silence, et une bouteille de Deutz Brut offerte.</p>
+      <div class="btn-row"><a class="btn btn--gold" href="https://lespajadore.chidesk.com/" target="_blank" rel="noopener"><span data-i18n="spa.book">Réserver le spa en ligne</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a><a class="btn" href="tel:+33188610303"><span data-i18n="spa.call">Appeler le spa</span></a></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="tarifs" aria-labelledby="tarifs-title" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="spa.prices.eyebrow">La carte</p>
+    <h2 class="h2" id="tarifs-title" data-i18n="spa.prices.title">Tarifs du spa</h2>
+    <p class="note" data-i18n="spa.prices.note">Tarifs de la carte des soins d’août 2025, à titre indicatif : le prix confirmé est celui affiché au moment de réserver.</p>
+    <div class="two" style="align-items:start">
+      <div><div class="price-group reveal"><table class="prices"><caption data-i18n="spa.p1.cap">Accès au spa</caption><thead><tr><th scope="col" data-i18n="prices.h.item">Prestation</th><th scope="col" style="text-align:right" data-i18n="prices.h.price">Tarif</th></tr></thead><tbody><tr><th scope="row"><span data-i18n="spa.p1.r0">Accès 2 h, non privatif, 1 personne</span><span class="sub" data-i18n="spa.p1.r0.sub">Hors vestiaire</span></th><td data-i18n="spa.p1.r0.p">55 € semaine · 80 € week-end et fériés</td></tr><tr><th scope="row"><span data-i18n="spa.p1.r1">Spa et champagne, 2 personnes</span><span class="sub" data-i18n="spa.p1.r1.sub">1h30 et 2 coupes de Deutz Brut</span></th><td data-i18n="spa.p1.r1.p">120 € semaine · 160 € week-end et fériés</td></tr><tr><th scope="row"><span data-i18n="spa.p1.r2">Abonnement nominatif d’un an</span><span class="sub" data-i18n="spa.p1.r2.sub">10 accès</span></th><td data-i18n="spa.p1.r2.p">450 € en semaine · 600 € tous les jours</td></tr></tbody></table></div><div class="price-group reveal"><table class="prices"><caption data-i18n="spa.p2.cap">La nuit, à deux</caption><thead><tr><th scope="col" data-i18n="prices.h.item">Prestation</th><th scope="col" style="text-align:right" data-i18n="prices.h.price">Tarif</th></tr></thead><tbody><tr><th scope="row"><span data-i18n="spa.p2.r0">Privatisation nocturne 2 h, arrivée 22h45</span><span class="sub" data-i18n="spa.p2.r0.sub">Une bouteille de Deutz Brut offerte</span></th><td data-i18n="spa.p2.r0.p">350 € dim. au jeu. · 390 € ven. et sam.</td></tr><tr><th scope="row"><span data-i18n="spa.p2.r1">Privatisation nocturne, arrivée 1h15</span><span class="sub" data-i18n="spa.p2.r1.sub">Réservation par téléphone</span></th><td data-i18n="spa.p2.r1.p">280 € dim. au jeu. · 320 € ven. et sam.</td></tr><tr><th scope="row"><span data-i18n="spa.p2.r2">Dîner et privatisation du spa, 2 personnes</span></th><td data-i18n="spa.p2.r2.p">470 € semaine · 510 € week-end et fériés</td></tr><tr><th scope="row"><span data-i18n="spa.p2.r3">Pack décoration</span><span class="sub" data-i18n="spa.p2.r3.sub">8 ballons hélium et une pancarte</span></th><td data-i18n="spa.p2.r3.p">100 €</td></tr></tbody></table></div></div>
+      <div><div class="price-group reveal"><table class="prices"><caption data-i18n="spa.p3.cap">Massages et formules</caption><thead><tr><th scope="col" data-i18n="prices.h.item">Prestation</th><th scope="col" style="text-align:right" data-i18n="prices.h.price">Tarif</th></tr></thead><tbody><tr><th scope="row"><span data-i18n="spa.p3.r0">Massage solo, 50 ou 80 min</span></th><td data-i18n="spa.p3.r0.p">120 € / 165 € semaine · 135 € / 180 € week-end</td></tr><tr><th scope="row"><span data-i18n="spa.p3.r1">Massage duo, 50 ou 80 min</span></th><td data-i18n="spa.p3.r1.p">220 € / 310 € semaine · 250 € / 330 € week-end</td></tr><tr><th scope="row"><span data-i18n="spa.p3.r2">1 h de spa et massage</span><span class="sub" data-i18n="spa.p3.r2.sub">Solo, duo ou trio, 50 ou 80 min</span></th><td data-i18n="spa.p3.r2.p">De 145 € à 620 €</td></tr><tr><th scope="row"><span data-i18n="spa.p3.r3">Formule détente en grotte de sel</span><span class="sub" data-i18n="spa.p3.r3.sub">Avec une masseuse, 1 h ou 2 h</span></th><td data-i18n="spa.p3.r3.p">140 € · 260 €</td></tr><tr><th scope="row"><span data-i18n="spa.p3.r4">Spa et déjeuner ou brunch</span><span class="sub" data-i18n="spa.p3.r4.sub">2 personnes ; 3 personnes : 270 € / 360 €</span></th><td data-i18n="spa.p3.r4.p">180 € semaine · 240 € week-end</td></tr><tr><th scope="row"><span data-i18n="spa.p3.r5">Spa et dîner</span><span class="sub" data-i18n="spa.p3.r5.sub">2 personnes ; 3 personnes : 315 € / 390 €</span></th><td data-i18n="spa.p3.r5.p">210 € lun. au mer. · 260 € jeu. au sam.</td></tr><tr><th scope="row"><span data-i18n="spa.p3.r6">Privatisation du spa, 2 h, jusqu’à 8 personnes</span><span class="sub" data-i18n="spa.p3.r6.sub">+45 € / +60 € par personne supplémentaire</span></th><td data-i18n="spa.p3.r6.p">450 € semaine · 600 € week-end et fériés</td></tr></tbody></table></div></div>
+    </div>
+  </div>
+</section>
+<section class="section section--tight" aria-labelledby="rules-title" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h3" id="rules-title" data-i18n="spa.rules.title">Bon à savoir</h2>
+    <ul class="rules">
+      <li data-i18n="spa.r1">Réservé aux 18 ans et plus.</li>
+      <li data-i18n="spa.r2">Maillot de bain obligatoire (vente sur place).</li>
+      <li data-i18n="spa.r3">Téléphones interdits : seul l’instant présent compte.</li>
+      <li data-i18n="spa.r4">Merci d’arriver 15 minutes avant votre créneau.</li>
+      <li data-i18n="spa.r5">Groupes de plus de 3 personnes non admis en accès non privatif.</li>
+      <li data-i18n="spa.r6">Report possible jusqu’à 24 h avant ; achats non remboursables.</li>
+    </ul>
+    <div class="cta-band" style="margin-top:2.5rem">
+      <h2 class="h3" data-i18n="spa.cta.t">Réserver votre moment</h2>
+      <div class="btn-row">
+        <a class="btn btn--gold" href="https://lespajadore.chidesk.com/" target="_blank" rel="noopener"><span data-i18n="spa.book">Réserver le spa en ligne</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a>
+        <a class="btn" href="tel:+33188610303">+33 1 88 61 03 03</a>
+        <a class="btn" href="https://wa.me/33188610303" target="_blank" rel="noopener"><span data-i18n="spa.wa">WhatsApp</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a>
+        <a class="btn" href="mailto:emotions@lespajadore.fr">emotions@lespajadore.fr</a>
+        <a class="btn" href="https://hotelparisjadore.secretbox.fr/" target="_blank" rel="noopener"><span data-i18n="spa.gift">Offrir le spa</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a>
+      </div>
+      <p class="note" style="margin-top:1rem" data-i18n="spa.cta.note">La réservation en ligne s’ouvre sur Chidesk, l’outil officiel du spa. Privatisation à 1h15 : par téléphone uniquement.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__grid">
+      <div>
+        <img class="ft__logo" src="assets/img/logo-paris-jadore-blanc.png" width="400" height="548" loading="lazy" alt="Paris j&#x27;Adore Hotel &amp; Spa, cinq étoiles" data-i18n-attr="alt:ft.logo">
+        <p class="sig" lang="en">Pleasure is the ultimate rebellion</p>
+        <p class="muted" data-i18n="ft.tag">Hôtel & Spa 5 étoiles pour les couples. Adultes uniquement, 18 ans et plus.</p>
+      </div>
+      <div>
+        <h2 data-i18n="ft.find">Nous trouver</h2>
+        <address>7 rue Beudant<br>75017 Paris<br>
+          <a class="" href="https://www.google.com/maps/search/?api=1&amp;query=48.882525%2C2.319262" target="_blank" rel="noopener"><span data-i18n="ft.map">Voir le plan</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a><br>
+          <a href="tel:+33153300300">+33 1 53 300 300</a><br>
+          <a href="mailto:emotions@hotelparisjadore.com">emotions@hotelparisjadore.com</a></address>
+      </div>
+      <div>
+        <h2 data-i18n="ft.explore">Explorer</h2>
+        <ul><li><a href="index.html"><span data-i18n="nav.home">Accueil</span></a></li><li><a href="chambres.html"><span data-i18n="nav.chambres">Chambres</span></a></li><li><a href="spa.html"><span data-i18n="nav.spa">Spa</span></a></li><li><a href="restaurant.html"><span data-i18n="nav.restaurant">Restaurant & bar</span></a></li><li><a href="experiences.html"><span data-i18n="nav.experiences">Expériences</span></a></li><li><a href="infos.html"><span data-i18n="nav.infos">Infos pratiques</span></a></li></ul>
+      </div>
+      <div>
+        <h2 data-i18n="ft.alsobook">Réserver aussi</h2>
+        <ul>
+          <li><a class="" href="https://lespajadore.chidesk.com/" target="_blank" rel="noopener"><span data-i18n="ft.spa">Le spa (Chidesk)</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a></li>
+          <li><a class="" href="https://bookings.zenchef.com/results?rid=355245&amp;fullscreen=1" target="_blank" rel="noopener"><span data-i18n="ft.table">Une table (Zenchef)</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a></li>
+          <li><a class="" href="https://hotelparisjadore.secretbox.fr/" target="_blank" rel="noopener"><span data-i18n="ft.gift">Un coffret cadeau (Secretbox)</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a></li>
+        </ul>
+        <h2 style="margin-top:1.5rem" data-i18n="ft.follow">Suivre</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/hotelparisjadore/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/hotelparisjadore/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.youtube.com/channel/UCPoUHIbH-20Jj9rn7wpLFjQ" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.tripadvisor.fr/Hotel_Review-g187147-d17764705-Reviews-Paris_j_Adore_Hotel_Spa-Paris_Ile_de_France.html" target="_blank" rel="noopener">TripAdvisor</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft__concept">
+      <p><span data-i18n="concept.text">Concept de refonte, site non officiel. Le site officiel de l’hôtel :</span> <a href="https://www.hotelparisjadore.com/" rel="noopener">hotelparisjadore.com</a></p>
+      <p data-i18n="ft.photos">Photographies : Paris j’Adore Hotel & Spa.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

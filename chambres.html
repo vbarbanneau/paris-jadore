@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="meta.chambres.title">Les huit décors · Chambres avec jacuzzi privatif · Paris j&#x27;Adore Hotel &amp; Spa</title>
+<meta name="description" content="Extravagante, Bain de minuit, Sublime, Précieuse, Boudoir, Passion, Élégante, Executive Passion : filtrez par équipement et comparez les décors." data-i18n-attr="content:meta.chambres.desc">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#070609">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paris j'Adore Hotel &amp; Spa">
+<meta property="og:title" content="Les huit décors · Chambres avec jacuzzi privatif · Paris j&#x27;Adore Hotel &amp; Spa">
+<meta property="og:description" content="Extravagante, Bain de minuit, Sublime, Précieuse, Boudoir, Passion, Élégante, Executive Passion : filtrez par équipement et comparez les décors.">
+<meta property="og:image" content="https://vbarbanneau.github.io/concept-hotels-paris/paris-jadore/assets/img/web/og-paris-jadore.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/web/monogramme-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/web/monogramme-192.png">
+<link rel="apple-touch-icon" href="assets/img/web/monogramme-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Jost:wght@300..500&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('pja-concept')==='ok')document.documentElement.classList.add('no-concept')}catch(e){}</script>
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/rooms.js" defer></script>
+</head>
+<body data-page="chambres">
+<a class="skip" href="#contenu" data-i18n="a11y.skip">Aller au contenu</a>
+<div class="concept" id="concept">
+  <p><span data-i18n="concept.text">Concept de refonte, site non officiel. Le site officiel de l’hôtel :</span> <a href="https://www.hotelparisjadore.com/" rel="noopener">hotelparisjadore.com</a></p>
+  <button type="button" class="concept__close" aria-label="Fermer l&#x27;avertissement" data-i18n-attr="aria-label:concept.close">×</button>
+</div>
+<header class="hd" id="hd">
+  <button class="hd__menu" type="button" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><span class="burger" aria-hidden="true"></span><span class="hd__menu-label" data-i18n="nav.menu">Menu</span><span class="visually-hidden" data-i18n="nav.menu.open">Ouvrir le menu</span></button>
+  <a class="hd__logo" href="index.html" aria-label="Paris j&#x27;Adore Hotel &amp; Spa, accueil" data-i18n-attr="aria-label:nav.logo"><img src="assets/img/logo-monogramme-or.png" width="40" height="40" alt=""><span class="hd__name" aria-hidden="true">Paris j’Adore<small>Hotel &amp; Spa</small></span></a>
+  <nav class="hd__nav" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.aria"><ul><li><a href="chambres.html" aria-current="page"><span data-i18n="nav.short.chambres">Chambres</span></a></li><li><a href="spa.html"><span data-i18n="nav.short.spa">Spa</span></a></li><li><a href="restaurant.html"><span data-i18n="nav.short.restaurant">Restaurant</span></a></li><li><a href="experiences.html"><span data-i18n="nav.short.experiences">Expériences</span></a></li><li><a href="infos.html"><span data-i18n="nav.short.infos">Infos</span></a></li></ul></nav>
+  <form class="book" id="book" action="https://app.mews.com/distributor/a4704c11-e44e-4046-9925-42c31bd6b5d6" method="get" target="_blank" rel="noopener" aria-label="Réserver une chambre" data-i18n-attr="aria-label:book.aria">
+    <input type="hidden" name="language" value="fr-FR">
+    <input type="hidden" name="currency" value="EUR">
+    <input type="hidden" name="mewsAdultCount" value="2">
+    <label class="book__f"><span data-i18n="book.start">Arrivée</span><input type="date" name="mewsStart" id="book-start"></label>
+    <label class="book__f"><span data-i18n="book.end">Départ</span><input type="date" name="mewsEnd" id="book-end"></label>
+    <p class="book__guests" data-i18n="book.guests">2 adultes</p>
+    <button class="btn btn--gold book__go" type="submit"><span data-i18n="book.go">Réserver</span><small data-i18n="book.go.sub">2 adultes</small><span class="visually-hidden" data-i18n="book.hint">(ouvre le moteur de réservation officiel dans un nouvel onglet)</span></button>
+    <p class="book__msg" id="book-msg" role="status"></p>
+  </form>
+  <button class="lang" type="button" id="lang" lang="en" aria-label="English version">EN</button>
+</header>
+<dialog class="menu" id="menu" aria-label="Menu" data-i18n-attr="aria-label:nav.menu">
+  <div class="menu__inner">
+    <div class="menu__top">
+      <a class="hd__logo" href="index.html"><img src="assets/img/logo-monogramme-or.png" width="40" height="40" alt=""><span class="hd__name">Paris j’Adore<small>Hotel &amp; Spa</small></span></a>
+      <button type="button" class="menu__close" data-close aria-label="Fermer le menu" data-i18n-attr="aria-label:nav.close">×</button>
+    </div>
+    <nav aria-label="Navigation principale" data-i18n-attr="aria-label:nav.aria"><ul><li><a href="index.html"><span data-i18n="nav.home">Accueil</span></a></li><li><a href="chambres.html" aria-current="page"><span data-i18n="nav.chambres">Chambres</span><small data-i18n="nav.chambres.sub">Chambres</small></a></li><li><a href="spa.html"><span data-i18n="nav.spa">Spa</span><small data-i18n="nav.spa.sub">Spa</small></a></li><li><a href="restaurant.html"><span data-i18n="nav.restaurant">Restaurant & bar</span><small data-i18n="nav.restaurant.sub">Restaurant</small></a></li><li><a href="experiences.html"><span data-i18n="nav.experiences">Expériences</span><small data-i18n="nav.experiences.sub">Expériences</small></a></li><li><a href="infos.html"><span data-i18n="nav.infos">Infos pratiques</span><small data-i18n="nav.infos.sub">Infos</small></a></li></ul></nav>
+    <div class="menu__foot">
+      <p>7 rue Beudant, 75017 Paris<br><a href="tel:+33153300300">+33 1 53 300 300</a> · <a href="mailto:emotions@hotelparisjadore.com">emotions@hotelparisjadore.com</a></p>
+      <p class="sig" lang="en">Pleasure is the ultimate rebellion</p>
+    </div>
+  </div>
+</dialog>
+<main id="contenu" tabindex="-1">
+
+<section class="pagehead pagehead--short" aria-labelledby="page-title">
+  <div class="hero__media" aria-hidden="true"><img src="assets/img/web/ambiance-lit-petales-roses-04-800.webp" srcset="assets/img/web/ambiance-lit-petales-roses-04-800.webp 800w, assets/img/web/ambiance-lit-petales-roses-04-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="hero__inner">
+    <p class="eyebrow" data-i18n="rooms.eyebrow">Chambres</p>
+    <h1 class="display" id="page-title" data-i18n="rooms.title">Huit décors, <em>huit scènes</em></h1>
+    <p class="lead" data-i18n="rooms.lead">Chaque chambre est unique. Choisissez par envie, comparez, puis laissez la porte se refermer.</p>
+  </div>
+</section>
+<div class="filters" id="filters">
+  <div class="wrap">
+    <div class="chips" role="group" aria-label="Filtrer par équipement" data-i18n-attr="aria-label:rooms.filters"><button type="button" class="chip" aria-pressed="false" data-feat="jacuzzi"><span data-i18n="feat.jacuzzi">Jacuzzi en chambre</span></button><button type="button" class="chip" aria-pressed="false" data-feat="pleinair"><span data-i18n="feat.pleinair">Terrasse ou balcon</span></button><button type="button" class="chip" aria-pressed="false" data-feat="litrond"><span data-i18n="feat.litrond">Lit rond</span></button><button type="button" class="chip" aria-pressed="false" data-feat="balancoire"><span data-i18n="feat.balancoire">Balançoire</span></button><button type="button" class="chip" aria-pressed="false" data-feat="douche"><span data-i18n="feat.douche">Douche sensorielle</span></button><button type="button" class="chip" aria-pressed="false" data-feat="vue"><span data-i18n="feat.vue">Vue sur Paris</span></button><button type="button" class="chip" aria-pressed="false" data-feat="baldaquin"><span data-i18n="feat.baldaquin">Lit à baldaquin</span></button><button type="button" class="chip" aria-pressed="false" data-feat="ample"><span data-i18n="feat.ample">30 m² et plus</span></button><button type="button" class="chip" aria-pressed="false" data-feat="pmr"><span data-i18n="feat.pmr">Accessible PMR</span></button></div>
+    <div class="filters__meta"><p id="rooms-count" role="status" aria-live="polite" style="margin:0" data-i18n="rooms.count.init">Les huit décors.</p><button type="button" class="filters__reset" id="filters-reset" data-i18n="rooms.reset">Tout afficher</button></div>
+  </div>
+</div>
+<section class="section section--tight" style="padding-top:0" aria-label="Liste des décors" data-i18n-attr="aria-label:rooms.list">
+  <div class="wrap">
+    <div class="grid" id="rooms-grid">
+<article class="rcard reveal" data-decor="extravagante" data-feats="jacuzzi pleinair litrond balancoire douche ample">
+  <a class="rcard__link" href="chambre-extravagante.html"><img src="assets/img/web/chambre-extravagante-lit-rond-01-800.webp" srcset="assets/img/web/chambre-extravagante-lit-rond-01-800.webp 800w, assets/img/web/chambre-extravagante-lit-rond-01-1300.webp 1300w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" width="1300" height="867" alt="Chambre Extravagante : grand lit rond gris sous une fresque tropicale, balançoire à gauche" data-i18n-attr="alt:room.extravagante.img0" loading="lazy" decoding="async" class="rcard__img" style="view-transition-name: decor-extravagante">
+  <div class="rcard__body"><h2 class="rcard__name">Extravagante</h2><p class="rcard__hook" data-i18n="room.extravagante.hook">La plus grande…</p><ul class="rcard__tags"><li><span data-i18n="room.extravagante.surface">37 m² + balcon de 8 m²</span></li><li><span data-i18n="room.extravagante.eq0">Lit rond King size</span></li><li><span data-i18n="room.extravagante.eq1">Jacuzzi rond pour 2 personnes</span></li><li><span data-i18n="room.extravagante.eq2">Douche sensorielle</span></li></ul></div></a>
+  <div class="rcard__foot"><label class="cmp"><input type="checkbox" value="extravagante"><span data-i18n="cmp.label">Comparer</span><span class="visually-hidden"> Extravagante</span></label><a class="link-arrow" href="chambre-extravagante.html"><span data-i18n="rooms.see">Le décor</span><span class="visually-hidden"> Extravagante</span></a></div>
+</article>
+<article class="rcard reveal" data-decor="bain-de-minuit" data-feats="jacuzzi deuxjacuzzis pleinair balancoire vue ample">
+  <a class="rcard__link" href="chambre-bain-de-minuit.html"><img src="assets/img/web/chambre-bain-de-minuit-jacuzzi-01-800.webp" srcset="assets/img/web/chambre-bain-de-minuit-jacuzzi-01-800.webp 800w, assets/img/web/chambre-bain-de-minuit-jacuzzi-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" width="1600" height="1067" alt="Chambre Bain de minuit, noir et or : jacuzzi éclairé de bleu au premier plan, lit au fond" data-i18n-attr="alt:room.bain-de-minuit.img0" loading="lazy" decoding="async" class="rcard__img" style="view-transition-name: decor-bain-de-minuit">
+  <div class="rcard__body"><h2 class="rcard__name">Bain de minuit</h2><p class="rcard__hook" data-i18n="room.bain-de-minuit.hook">Ma terrasse privée…</p><ul class="rcard__tags"><li><span data-i18n="room.bain-de-minuit.surface">30 m² + terrasse de 12 m²</span></li><li><span data-i18n="room.bain-de-minuit.eq0">Deux jacuzzis : un en chambre, un sur la terrasse</span></li><li><span data-i18n="room.bain-de-minuit.eq1">Terrasse privée de 12 m²</span></li><li><span data-i18n="room.bain-de-minuit.eq2">Balançoire</span></li></ul></div></a>
+  <div class="rcard__foot"><label class="cmp"><input type="checkbox" value="bain-de-minuit"><span data-i18n="cmp.label">Comparer</span><span class="visually-hidden"> Bain de minuit</span></label><a class="link-arrow" href="chambre-bain-de-minuit.html"><span data-i18n="rooms.see">Le décor</span><span class="visually-hidden"> Bain de minuit</span></a></div>
+</article>
+<article class="rcard reveal" data-decor="sublime" data-feats="jacuzzi vue salon ample">
+  <a class="rcard__link" href="chambre-sublime.html"><img src="assets/img/web/chambre-sublime-baie-vitree-02-800.webp" srcset="assets/img/web/chambre-sublime-baie-vitree-02-800.webp 800w, assets/img/web/chambre-sublime-baie-vitree-02-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" width="1600" height="1068" alt="Chambre Sublime, beige rosé : lustres de cristal, jacuzzi derrière un muret et grandes baies sur les toits de zinc" data-i18n-attr="alt:room.sublime.img0" loading="lazy" decoding="async" class="rcard__img" style="view-transition-name: decor-sublime">
+  <div class="rcard__body"><h2 class="rcard__name">Sublime</h2><p class="rcard__hook" data-i18n="room.sublime.hook">Une grande baie vitrée pour voir Paris en grand !</p><ul class="rcard__tags"><li><span data-i18n="room.sublime.surface">30 m²</span></li><li><span data-i18n="room.sublime.eq0">Jacuzzi rond pour 2 personnes</span></li><li><span data-i18n="room.sublime.eq1">Grande baie vitrée, vue panoramique</span></li><li><span data-i18n="room.sublime.eq2">Espace salon</span></li></ul></div></a>
+  <div class="rcard__foot"><label class="cmp"><input type="checkbox" value="sublime"><span data-i18n="cmp.label">Comparer</span><span class="visually-hidden"> Sublime</span></label><a class="link-arrow" href="chambre-sublime.html"><span data-i18n="rooms.see">Le décor</span><span class="visually-hidden"> Sublime</span></a></div>
+</article>
+<article class="rcard reveal" data-decor="precieuse" data-feats="jacuzzi balancoire baldaquin ample">
+  <a class="rcard__link" href="chambre-precieuse.html"><img src="assets/img/web/chambre-precieuse-baldaquin-01-800.webp" srcset="assets/img/web/chambre-precieuse-baldaquin-01-800.webp 800w, assets/img/web/chambre-precieuse-baldaquin-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" width="1600" height="1067" alt="Chambre Précieuse : lit à baldaquin, tête de lit capitonnée ivoire, velours bordeaux et drapés prune et cuivre" data-i18n-attr="alt:room.precieuse.img0" loading="lazy" decoding="async" class="rcard__img" style="view-transition-name: decor-precieuse">
+  <div class="rcard__body"><h2 class="rcard__name">Précieuse</h2><p class="rcard__hook" data-i18n="room.precieuse.hook">Symbole du romantisme</p><ul class="rcard__tags"><li><span data-i18n="room.precieuse.surface">30 m²</span></li><li><span data-i18n="room.precieuse.eq0">Jacuzzi pour 2 personnes</span></li><li><span data-i18n="room.precieuse.eq1">Lit à baldaquin</span></li><li><span data-i18n="room.precieuse.eq2">Balançoire</span></li></ul></div></a>
+  <div class="rcard__foot"><label class="cmp"><input type="checkbox" value="precieuse"><span data-i18n="cmp.label">Comparer</span><span class="visually-hidden"> Précieuse</span></label><a class="link-arrow" href="chambre-precieuse.html"><span data-i18n="rooms.see">Le décor</span><span class="visually-hidden"> Précieuse</span></a></div>
+</article>
+<article class="rcard reveal" data-decor="boudoir" data-feats="jacuzzi balancoire vue">
+  <a class="rcard__link" href="chambre-boudoir.html"><img src="assets/img/web/chambre-boudoir-balancoire-01-800.webp" srcset="assets/img/web/chambre-boudoir-balancoire-01-800.webp 800w, assets/img/web/chambre-boudoir-balancoire-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" width="1600" height="1101" alt="Chambre Boudoir bleu canard : panneaux de velours capitonné, balançoire dorée devant le lit, lampes en verre soufflé" data-i18n-attr="alt:room.boudoir.img0" loading="lazy" decoding="async" class="rcard__img" style="view-transition-name: decor-boudoir">
+  <div class="rcard__body"><h2 class="rcard__name">Boudoir</h2><p class="rcard__hook" data-i18n="room.boudoir.hook">Luxuriance sous les toits de Paris</p><ul class="rcard__tags"><li><span data-i18n="room.boudoir.surface">25 m², mansardée</span></li><li><span data-i18n="room.boudoir.eq0">Jacuzzi pour 2 personnes</span></li><li><span data-i18n="room.boudoir.eq1">Lit Queen size</span></li><li><span data-i18n="room.boudoir.eq2">Balançoire</span></li></ul></div></a>
+  <div class="rcard__foot"><label class="cmp"><input type="checkbox" value="boudoir"><span data-i18n="cmp.label">Comparer</span><span class="visually-hidden"> Boudoir</span></label><a class="link-arrow" href="chambre-boudoir.html"><span data-i18n="rooms.see">Le décor</span><span class="visually-hidden"> Boudoir</span></a></div>
+</article>
+<article class="rcard reveal" data-decor="passion" data-feats="jacuzzi litrond balancoire ample">
+  <a class="rcard__link" href="chambre-passion.html"><img src="assets/img/web/chambre-passion-lit-petale-01-800.webp" srcset="assets/img/web/chambre-passion-lit-petale-01-800.webp 800w, assets/img/web/chambre-passion-lit-petale-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" width="1600" height="1067" alt="Chambre Passion : lit rond à tête de lit rouge en forme de pétale, balançoire à coussin rouge, parquet clair" data-i18n-attr="alt:room.passion.img0" loading="lazy" decoding="async" class="rcard__img" style="view-transition-name: decor-passion">
+  <div class="rcard__body"><h2 class="rcard__name">Passion</h2><p class="rcard__hook" data-i18n="room.passion.hook">Luxe et volupté</p><ul class="rcard__tags"><li><span data-i18n="room.passion.surface">25 ou 30 m², deux formats</span></li><li><span data-i18n="room.passion.eq0">Lit rond, tête de lit en forme de pétale</span></li><li><span data-i18n="room.passion.eq1">Jacuzzi pour 2 personnes</span></li><li><span data-i18n="room.passion.eq2">Balançoire</span></li></ul></div></a>
+  <div class="rcard__foot"><label class="cmp"><input type="checkbox" value="passion"><span data-i18n="cmp.label">Comparer</span><span class="visually-hidden"> Passion</span></label><a class="link-arrow" href="chambre-passion.html"><span data-i18n="rooms.see">Le décor</span><span class="visually-hidden"> Passion</span></a></div>
+</article>
+<article class="rcard reveal" data-decor="elegante" data-feats="jacuzzi">
+  <a class="rcard__link" href="chambre-elegante.html"><img src="assets/img/web/chambre-elegante-lit-01-800.webp" srcset="assets/img/web/chambre-elegante-lit-01-800.webp 800w, assets/img/web/chambre-elegante-lit-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" width="1600" height="1098" alt="Chambre Élégante crème et or : lit au plaid bronze, appliques de cristal, paroi vitrée vers la salle de bain" data-i18n-attr="alt:room.elegante.img0" loading="lazy" decoding="async" class="rcard__img" style="view-transition-name: decor-elegante">
+  <div class="rcard__body"><h2 class="rcard__name">Élégante</h2><p class="rcard__hook" data-i18n="room.elegante.hook">Une escapade très parisienne</p><ul class="rcard__tags"><li><span data-i18n="room.elegante.surface">19 m²</span></li><li><span data-i18n="room.elegante.eq0">Jacuzzi pour 2 personnes</span></li><li><span data-i18n="room.elegante.eq1">Lit Queen size</span></li><li><span data-i18n="room.elegante.eq2">Minibar, TV écran plat, plateau café et thé</span></li></ul></div></a>
+  <div class="rcard__foot"><label class="cmp"><input type="checkbox" value="elegante"><span data-i18n="cmp.label">Comparer</span><span class="visually-hidden"> Élégante</span></label><a class="link-arrow" href="chambre-elegante.html"><span data-i18n="rooms.see">Le décor</span><span class="visually-hidden"> Élégante</span></a></div>
+</article>
+<article class="rcard reveal" data-decor="executive-passion" data-feats="douche balancoire pmr">
+  <a class="rcard__link" href="chambre-executive-passion.html"><img src="assets/img/web/chambre-executive-passion-lit-coquille-01-800.webp" srcset="assets/img/web/chambre-executive-passion-lit-coquille-01-800.webp 800w, assets/img/web/chambre-executive-passion-lit-coquille-01-1600.webp 1600w" sizes="(min-width: 1100px) 33vw, (min-width: 700px) 50vw, 100vw" width="1600" height="1016" alt="Chambre Executive Passion rouge profond : tête de lit en coquille, rideaux de velours, balançoire rouge" data-i18n-attr="alt:room.executive-passion.img0" loading="lazy" decoding="async" class="rcard__img" style="view-transition-name: decor-executive-passion">
+  <div class="rcard__body"><h2 class="rcard__name">Executive Passion</h2><p class="rcard__hook" data-i18n="room.executive-passion.hook">Luxe et volupté</p><ul class="rcard__tags"><li><span data-i18n="room.executive-passion.surface">25 m²</span></li><li><span data-i18n="room.executive-passion.eq0">Douche sensorielle Sensory Sky, à l’italienne</span></li><li><span data-i18n="room.executive-passion.eq1">Balançoire</span></li><li><span data-i18n="room.executive-passion.eq2">Chambre conforme aux normes d’accessibilité PMR</span></li></ul></div></a>
+  <div class="rcard__foot"><label class="cmp"><input type="checkbox" value="executive-passion"><span data-i18n="cmp.label">Comparer</span><span class="visually-hidden"> Executive Passion</span></label><a class="link-arrow" href="chambre-executive-passion.html"><span data-i18n="rooms.see">Le décor</span><span class="visually-hidden"> Executive Passion</span></a></div>
+</article>
+    </div>
+    <div class="tray" id="tray" hidden>
+      <p id="tray-text" aria-live="polite"></p>
+      <div class="btn-row" style="margin:0"><button type="button" class="btn" id="tray-clear" data-i18n="cmp.clear">Effacer</button><button type="button" class="btn btn--gold" id="tray-go" data-i18n="cmp.go">Comparer</button></div>
+    </div>
+    <p class="note" style="margin-top:2rem" data-i18n="rooms.note">Les tarifs ne s’affichent que dans le moteur de réservation : ils varient selon la date. Les surfaces et équipements sont ceux annoncés par l’hôtel.</p>
+    <div class="cta-band" style="margin-top:2rem">
+      <h2 class="h3" data-i18n="rooms.cta.t">Vous hésitez encore ?</h2>
+      <p class="muted" data-i18n="rooms.cta.p">Répondez à trois questions : nous vous soufflons le décor.</p>
+      <a class="btn" href="index.html#envies"><span data-i18n="home.cta.envies">Ce soir, vous avez envie de…</span></a>
+    </div>
+  </div>
+</section>
+<dialog class="compare" id="compare" aria-labelledby="compare-title">
+  <div class="compare__inner">
+    <div class="compare__head"><h2 class="h3" id="compare-title" style="margin:0" data-i18n="cmp.title">Côte à côte</h2><button type="button" class="lightbox__btn" data-close aria-label="Fermer le comparateur" data-i18n-attr="aria-label:cmp.close">×</button></div>
+    <div id="compare-body"></div>
+  </div>
+</dialog>
+
+</main>
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__grid">
+      <div>
+        <img class="ft__logo" src="assets/img/logo-paris-jadore-blanc.png" width="400" height="548" loading="lazy" alt="Paris j&#x27;Adore Hotel &amp; Spa, cinq étoiles" data-i18n-attr="alt:ft.logo">
+        <p class="sig" lang="en">Pleasure is the ultimate rebellion</p>
+        <p class="muted" data-i18n="ft.tag">Hôtel & Spa 5 étoiles pour les couples. Adultes uniquement, 18 ans et plus.</p>
+      </div>
+      <div>
+        <h2 data-i18n="ft.find">Nous trouver</h2>
+        <address>7 rue Beudant<br>75017 Paris<br>
+          <a class="" href="https://www.google.com/maps/search/?api=1&amp;query=48.882525%2C2.319262" target="_blank" rel="noopener"><span data-i18n="ft.map">Voir le plan</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a><br>
+          <a href="tel:+33153300300">+33 1 53 300 300</a><br>
+          <a href="mailto:emotions@hotelparisjadore.com">emotions@hotelparisjadore.com</a></address>
+      </div>
+      <div>
+        <h2 data-i18n="ft.explore">Explorer</h2>
+        <ul><li><a href="index.html"><span data-i18n="nav.home">Accueil</span></a></li><li><a href="chambres.html"><span data-i18n="nav.chambres">Chambres</span></a></li><li><a href="spa.html"><span data-i18n="nav.spa">Spa</span></a></li><li><a href="restaurant.html"><span data-i18n="nav.restaurant">Restaurant & bar</span></a></li><li><a href="experiences.html"><span data-i18n="nav.experiences">Expériences</span></a></li><li><a href="infos.html"><span data-i18n="nav.infos">Infos pratiques</span></a></li></ul>
+      </div>
+      <div>
+        <h2 data-i18n="ft.alsobook">Réserver aussi</h2>
+        <ul>
+          <li><a class="" href="https://lespajadore.chidesk.com/" target="_blank" rel="noopener"><span data-i18n="ft.spa">Le spa (Chidesk)</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a></li>
+          <li><a class="" href="https://bookings.zenchef.com/results?rid=355245&amp;fullscreen=1" target="_blank" rel="noopener"><span data-i18n="ft.table">Une table (Zenchef)</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a></li>
+          <li><a class="" href="https://hotelparisjadore.secretbox.fr/" target="_blank" rel="noopener"><span data-i18n="ft.gift">Un coffret cadeau (Secretbox)</span><span class="ext" aria-hidden="true">↗</span><span class="visually-hidden" data-i18n="a11y.newtab">(nouvel onglet)</span></a></li>
+        </ul>
+        <h2 style="margin-top:1.5rem" data-i18n="ft.follow">Suivre</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/hotelparisjadore/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/hotelparisjadore/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.youtube.com/channel/UCPoUHIbH-20Jj9rn7wpLFjQ" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.tripadvisor.fr/Hotel_Review-g187147-d17764705-Reviews-Paris_j_Adore_Hotel_Spa-Paris_Ile_de_France.html" target="_blank" rel="noopener">TripAdvisor</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft__concept">
+      <p><span data-i18n="concept.text">Concept de refonte, site non officiel. Le site officiel de l’hôtel :</span> <a href="https://www.hotelparisjadore.com/" rel="noopener">hotelparisjadore.com</a></p>
+      <p data-i18n="ft.photos">Photographies : Paris j’Adore Hotel & Spa.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
