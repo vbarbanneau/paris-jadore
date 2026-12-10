@@ -50,11 +50,11 @@
     var missing = rec.best.hit.length < wants.length;
     var altR = rec.alt && rec.alt.score > 0 ? rec.alt.r : null;
     result.innerHTML =
-      '<img class="result__img" src="' + r.img.src + '" srcset="' + r.img.srcset + '" sizes="(min-width: 1000px) 45vw, 100vw" width="' + r.img.w + '" height="' + r.img.h + '" alt="' + esc(r.img.alt[lang]) + '">' +
+      '<img class="result__img" src="' + r.img.src + '" srcset="' + r.img.srcset + '" sizes="(min-width: 1000px) 45vw, 100vw" width="' + r.img.w + '" height="' + r.img.h + '" alt="' + esc(r.img.alt) + '">' +
       '<div class="result__body">' +
       '<p class="eyebrow">' + esc(t('envies.yours')) + '</p>' +
       '<h3 class="result__name">' + esc(r.name) + '</h3>' +
-      '<p class="dcard__hook" style="color:var(--tint-ink)">' + esc(r.hook[lang]) + ' · ' + esc(r.surface[lang]) + '</p>' +
+      '<p class="dcard__hook" style="color:var(--tint-ink)">' + esc(r.hook) + ' · ' + esc(r.surface) + '</p>' +
       (why.length ? '<p class="result__why">' + esc(t('envies.for')) + (lang === 'fr' ? ' : ' : ': ') + esc(why.join(', ')) + '</p>' : '') +
       (missing ? '<p class="result__why">' + esc(t('envies.nomatch')) + '</p>' : '') +
       '<div class="btn-row"><a class="btn btn--gold" href="' + r.href + '">' + esc(t('envies.discover')) + ' ' + esc(r.name) + '</a>' +
@@ -76,7 +76,6 @@
       render();
     });
     section.addEventListener('change', function (e) { if (e.target.matches('input[type="radio"]')) render(); });
-    document.addEventListener('pja:lang', function () { if (recommend()) render(); });
   }
 
   /* ---------- Rail : la section prend la teinte du décor survolé ---------- */
@@ -152,6 +151,5 @@
       labels();
     })(performance.now());
   });
-  document.addEventListener('pja:lang', labels);
   labels();
 })();

@@ -1,0 +1,7 @@
+Polices du site, hébergées localement (aucun appel à Google Fonts).
+
+Bodoni Moda (romain et italique), Jost, Pinyon Script
+Source : Google Fonts. Sous-ensemble latin, format woff2.
+Bodoni Moda : variante à graisse fixe (400) dérivée de la police variable, axe optique limité à 18-96.
+Jost : graisses limitées à 300-500, les seules utilisées par le site.
+Licence : SIL Open Font License 1.1 (https://openfontlicense.org). Utilisation, copie, modification et redistribution libres, avec cette mention ; les polices ne se vendent pas seules.

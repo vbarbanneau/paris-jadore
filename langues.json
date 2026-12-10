@@ -1,0 +1,49 @@
+{
+  "base": {
+    "apercu": "https://vbarbanneau.github.io/paris-jadore/",
+    "lancement": "https://www.hotelparisjadore.com/"
+  },
+  "defaut": "fr",
+  "langues": [
+    {
+      "code": "fr",
+      "nom": "Français",
+      "dossier": "",
+      "actif": true,
+      "mews": "fr-FR",
+      "og": "fr_FR"
+    },
+    {
+      "code": "en",
+      "nom": "English",
+      "dossier": "en",
+      "actif": true,
+      "mews": "en-US",
+      "og": "en_US"
+    },
+    {
+      "code": "ko",
+      "nom": "한국어",
+      "dossier": "ko",
+      "actif": false,
+      "mews": "ko-KR",
+      "og": "ko_KR",
+      "polices": {
+        "serif": "'Batang', 'AppleMyungjo', 'Noto Serif CJK KR', serif",
+        "sans": "'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', system-ui, sans-serif"
+      }
+    },
+    {
+      "code": "ru",
+      "nom": "Русский",
+      "dossier": "ru",
+      "actif": false,
+      "mews": "ru-RU",
+      "og": "ru_RU",
+      "polices": {
+        "serif": "Georgia, 'Times New Roman', serif",
+        "sans": "'Segoe UI', Roboto, Arial, system-ui, sans-serif"
+      }
+    }
+  ]
+}

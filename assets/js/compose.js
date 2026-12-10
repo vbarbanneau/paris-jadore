@@ -22,7 +22,7 @@
   end.min = PJA.addDays(today, 1);
 
   function fmt(isoStr) {
-    return PJA.fromIso(isoStr).toLocaleDateString(PJA.lang === 'en' ? 'en-GB' : 'fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+    return PJA.fromIso(isoStr).toLocaleDateString(PJA.lang === 'en' ? 'en-GB' : PJA.lang, { day: 'numeric', month: 'long', year: 'numeric' });
   }
   function colon() { return PJA.lang === 'fr' ? ' : ' : ': '; }
   function text() {
@@ -74,7 +74,6 @@
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(msg).then(ok, fail);
     else fail();
   });
-  document.addEventListener('pja:lang', render);
   document.addEventListener('pja:dates', function () { syncDates(); render(); });
   syncDates();
   render();

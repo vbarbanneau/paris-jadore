@@ -12,20 +12,28 @@
 <meta property="og:title" content="Demande en mariage, événements et coffrets cadeaux · Paris j&#x27;Adore Hotel &amp; Spa">
 <meta property="og:description" content="Préparez une demande en mariage, composez votre nuit (champagne, pétales, gâteau), privatisez le restaurant ou le spa, offrez un coffret.">
 <meta property="og:image" content="https://vbarbanneau.github.io/paris-jadore/assets/img/web/og-paris-jadore.jpg">
+<!--i18n:start-->
+<link rel="canonical" href="https://vbarbanneau.github.io/paris-jadore/experiences.html">
+<link rel="alternate" hreflang="fr" href="https://vbarbanneau.github.io/paris-jadore/experiences.html">
+<link rel="alternate" hreflang="en" href="https://vbarbanneau.github.io/paris-jadore/en/experiences.html">
+<link rel="alternate" hreflang="x-default" href="https://vbarbanneau.github.io/paris-jadore/experiences.html">
+<meta property="og:url" content="https://vbarbanneau.github.io/paris-jadore/experiences.html">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_US">
+<!--i18n:end-->
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/web/monogramme-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/web/monogramme-192.png">
 <link rel="apple-touch-icon" href="assets/img/web/monogramme-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Jost:wght@300..500&family=Pinyon+Script&display=swap">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="preload" href="assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.min.css">
 <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('pja-concept')==='ok')document.documentElement.classList.add('no-concept')}catch(e){}</script>
-<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/textes.fr.js" defer></script>
 <script src="assets/js/data.js" defer></script>
 <script src="assets/js/site.js" defer></script>
 <script src="assets/js/compose.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://vbarbanneau.github.io/paris-jadore/"},{"@type":"ListItem","position":2,"name":"Expériences","item":"https://vbarbanneau.github.io/paris-jadore/experiences.html"}]}</script>
 </head>
 <body data-page="experiences">
 <a class="skip" href="#contenu" data-i18n="a11y.skip">Aller au contenu</a>
@@ -35,7 +43,7 @@
 </div>
 <header class="hd" id="hd">
   <button class="hd__menu" type="button" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><span class="burger" aria-hidden="true"></span><span class="hd__menu-label" data-i18n="nav.menu">Menu</span><span class="visually-hidden" data-i18n="nav.menu.open">Ouvrir le menu</span></button>
-  <a class="hd__logo" href="index.html" aria-label="Paris j&#x27;Adore Hotel &amp; Spa, accueil" data-i18n-attr="aria-label:nav.logo"><img src="assets/img/logo-monogramme-or.png" width="40" height="40" alt=""><span class="hd__name" aria-hidden="true">Paris j’Adore<small>Hotel &amp; Spa</small></span></a>
+  <a class="hd__logo" href="index.html" aria-label="Paris j&#x27;Adore Hotel &amp; Spa, accueil" data-i18n-attr="aria-label:nav.logo"><img src="assets/img/web/monogramme-96.webp" width="40" height="40" alt=""><span class="hd__name" aria-hidden="true">Paris j’Adore<small>Hotel &amp; Spa</small></span></a>
   <nav class="hd__nav" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.aria"><ul><li><a href="chambres.html"><span data-i18n="nav.short.chambres">Chambres</span></a></li><li><a href="spa.html"><span data-i18n="nav.short.spa">Spa</span></a></li><li><a href="restaurant.html"><span data-i18n="nav.short.restaurant">Restaurant</span></a></li><li><a href="experiences.html" aria-current="page"><span data-i18n="nav.short.experiences">Expériences</span></a></li><li><a href="infos.html"><span data-i18n="nav.short.infos">Infos</span></a></li></ul></nav>
   <form class="book" id="book" action="https://app.mews.com/distributor/a4704c11-e44e-4046-9925-42c31bd6b5d6" method="get" target="_blank" rel="noopener" aria-label="Réserver une chambre" data-i18n-attr="aria-label:book.aria">
     <input type="hidden" name="language" value="fr-FR">
@@ -47,15 +55,16 @@
     <button class="btn btn--gold book__go" type="submit"><span data-i18n="book.go">Réserver</span><small data-i18n="book.go.sub">2 adultes</small><span class="visually-hidden" data-i18n="book.hint">(ouvre le moteur de réservation officiel dans un nouvel onglet)</span></button>
     <p class="book__msg" id="book-msg" role="status"></p>
   </form>
-  <button class="lang" type="button" id="lang" lang="en" aria-label="English version">EN</button>
+  <a class="hd__tel" href="tel:+33153300300" aria-label="Appeler l’hôtel" data-i18n-attr="aria-label:nav.call"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+  <!--lang:start--><a class="lang" href="en/experiences.html" hreflang="en" lang="en" aria-label="English">EN</a><!--lang:end-->
 </header>
 <dialog class="menu" id="menu" aria-label="Menu" data-i18n-attr="aria-label:nav.menu">
   <div class="menu__inner">
     <div class="menu__top">
-      <a class="hd__logo" href="index.html"><img src="assets/img/logo-monogramme-or.png" width="40" height="40" alt=""><span class="hd__name">Paris j’Adore<small>Hotel &amp; Spa</small></span></a>
+      <a class="hd__logo" href="index.html"><img src="assets/img/web/monogramme-96.webp" width="40" height="40" alt=""><span class="hd__name">Paris j’Adore<small>Hotel &amp; Spa</small></span></a>
       <button type="button" class="menu__close" data-close aria-label="Fermer le menu" data-i18n-attr="aria-label:nav.close">×</button>
     </div>
-    <nav aria-label="Navigation principale" data-i18n-attr="aria-label:nav.aria"><ul><li><a href="index.html"><span data-i18n="nav.home">Accueil</span></a></li><li><a href="chambres.html"><span data-i18n="nav.chambres">Chambres</span><small data-i18n="nav.chambres.sub">Chambres</small></a></li><li><a href="spa.html"><span data-i18n="nav.spa">Spa</span><small data-i18n="nav.spa.sub">Spa</small></a></li><li><a href="restaurant.html"><span data-i18n="nav.restaurant">Restaurant & bar</span><small data-i18n="nav.restaurant.sub">Restaurant</small></a></li><li><a href="experiences.html" aria-current="page"><span data-i18n="nav.experiences">Expériences</span><small data-i18n="nav.experiences.sub">Expériences</small></a></li><li><a href="infos.html"><span data-i18n="nav.infos">Infos pratiques</span><small data-i18n="nav.infos.sub">Infos</small></a></li></ul></nav>
+    <nav aria-label="Navigation principale" data-i18n-attr="aria-label:nav.aria"><ul><li><a href="index.html"><span data-i18n="nav.home">Accueil</span></a></li><li><a href="chambres.html"><span data-i18n="nav.chambres">Chambres</span><small data-i18n="nav.chambres.sub">Chambres</small></a></li><li><a href="spa.html"><span data-i18n="nav.spa">Spa</span><small data-i18n="nav.spa.sub">Spa</small></a></li><li><a href="restaurant.html"><span data-i18n="nav.restaurant">Restaurant & bar</span><small data-i18n="nav.restaurant.sub">Restaurant</small></a></li><li><a href="experiences.html" aria-current="page"><span data-i18n="nav.experiences">Expériences</span><small data-i18n="nav.experiences.sub">Expériences</small></a></li><li class="menu__sub"><ul><li><a href="demande-en-mariage.html"><span data-i18n="nav.demande">Demande en mariage</span></a></li><li><a href="nuit-de-noces.html"><span data-i18n="nav.noces">Nuit de noces</span></a></li><li><a href="escapade.html"><span data-i18n="nav.escapade">Escapade romantique</span></a></li></ul></li><li><a href="infos.html"><span data-i18n="nav.infos">Infos pratiques</span><small data-i18n="nav.infos.sub">Infos</small></a></li></ul></nav>
     <div class="menu__foot">
       <p>7 rue Beudant, 75017 Paris<br><a href="tel:+33153300300">+33 1 53 300 300</a> · <a href="mailto:emotions@hotelparisjadore.com">emotions@hotelparisjadore.com</a></p>
       <p class="sig" lang="en">Pleasure is the ultimate rebellion</p>
@@ -65,7 +74,7 @@
 <main id="contenu" tabindex="-1">
 
 <section class="pagehead" aria-labelledby="page-title">
-  <div class="hero__media" aria-hidden="true"><img src="assets/img/web/ambiance-couple-petales-salon-01-800.webp" srcset="assets/img/web/ambiance-couple-petales-salon-01-800.webp 800w, assets/img/web/ambiance-couple-petales-salon-01-1086.webp 1086w" sizes="100vw" width="1086" height="724" alt="" fetchpriority="high" decoding="async"></div>
+  <div class="hero__media" aria-hidden="true"><img src="assets/img/web/ambiance-couple-petales-salon-01-800.webp" srcset="assets/img/web/ambiance-couple-petales-salon-01-750.webp 750w, assets/img/web/ambiance-couple-petales-salon-01-800.webp 800w, assets/img/web/ambiance-couple-petales-salon-01-1086.webp 1086w" sizes="100vw" width="1086" height="724" alt="" fetchpriority="high" decoding="async"></div>
   <div class="hero__inner">
     <p class="eyebrow" data-i18n="exp.eyebrow">Expériences</p>
     <h1 class="display" id="page-title" data-i18n="exp.title">Les grands soirs <em>se préparent</em></h1>
@@ -73,7 +82,18 @@
     <div class="btn-row"><a class="btn btn--gold" href="#composer"><span data-i18n="home.tile2.t">Composer votre nuit</span></a><a class="btn" href="#cadeaux"><span data-i18n="exp.gift.cta">Offrir</span></a></div>
   </div>
 </section>
-<section class="section" id="demande" aria-labelledby="demande-title">
+<section class="section" id="moments" aria-labelledby="moments-title">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="exp.moments.eyebrow">Trois moments</p>
+    <h2 class="h2" id="moments-title" data-i18n="exp.moments.title">Pour un oui, une nuit, <em>un week-end</em></h2>
+    <div class="tiles">
+      <a class="tile reveal" href="demande-en-mariage.html"><img src="assets/img/web/ambiance-couple-petales-salon-01-800.webp" srcset="assets/img/web/ambiance-couple-petales-salon-01-750.webp 750w, assets/img/web/ambiance-couple-petales-salon-01-800.webp 800w, assets/img/web/ambiance-couple-petales-salon-01-1086.webp 1086w" sizes="(min-width: 800px) 33vw, 100vw" width="1086" height="724" alt="" loading="lazy" decoding="async"><div class="tile__body"><h3 data-i18n="open.m1">Demander sa main</h3><p data-i18n="home.tile1.p">Pétales de roses, dîner sur la terrasse, et même un paparazzi.</p></div></a>
+      <a class="tile reveal" href="nuit-de-noces.html"><img src="assets/img/web/ambiance-lit-petales-roses-04-800.webp" srcset="assets/img/web/ambiance-lit-petales-roses-04-750.webp 750w, assets/img/web/ambiance-lit-petales-roses-04-800.webp 800w, assets/img/web/ambiance-lit-petales-roses-04-1600.webp 1600w" sizes="(min-width: 800px) 33vw, 100vw" width="1600" height="1067" alt="" loading="lazy" decoding="async"><div class="tile__body"><h3 data-i18n="open.m2">La nuit de noces</h3><p data-i18n="exp.m2.p">Un décor pour deux, le spa la nuit, un dîner sous la verrière.</p></div></a>
+      <a class="tile reveal" href="escapade.html"><img src="assets/img/web/chambre-bain-de-minuit-terrasse-jacuzzi-03-800.webp" srcset="assets/img/web/chambre-bain-de-minuit-terrasse-jacuzzi-03-750.webp 750w, assets/img/web/chambre-bain-de-minuit-terrasse-jacuzzi-03-800.webp 800w, assets/img/web/chambre-bain-de-minuit-terrasse-jacuzzi-03-1300.webp 1300w" sizes="(min-width: 800px) 33vw, 100vw" width="1300" height="867" alt="" loading="lazy" decoding="async"><div class="tile__body"><h3 data-i18n="open.m3">L’escapade</h3><p data-i18n="exp.m3.p">Jacuzzi privatif, spa, brunch : un week-end sans quitter Paris.</p></div></a>
+    </div>
+  </div>
+</section>
+<section class="section" id="demande" aria-labelledby="demande-title" style="padding-top:0">
   <div class="wrap two">
     <div>
       <p class="eyebrow" data-i18n="exp.vip.eyebrow">Séjour VIP</p>
@@ -85,9 +105,10 @@
         <li data-i18n="exp.d3">Un paparazzi pour immortaliser la demande</li>
         <li data-i18n="exp.d4">Champagne, Love Box, ballons, gâteau sur mesure</li>
       </ul>
+      <a class="link-arrow" href="demande-en-mariage.html"><span data-i18n="exp.moments.cta">La page dédiée</span></a>
       <p class="note" style="margin-top:1rem" data-i18n="exp.d.note">Sur demande, à préciser au moment de réserver ; l’hôtel vous confirme disponibilités et tarifs.</p>
     </div>
-    <div class="split__media reveal"><img src="assets/img/web/ambiance-lit-petales-roses-04-800.webp" srcset="assets/img/web/ambiance-lit-petales-roses-04-800.webp 800w, assets/img/web/ambiance-lit-petales-roses-04-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="1067" alt="Un couple en peignoir sur un lit couvert de pétales de roses, balançoire rouge au premier plan" data-i18n-attr="alt:exp.img.petales" loading="lazy" decoding="async"></div>
+    <div class="split__media reveal"><img src="assets/img/web/ambiance-lit-petales-roses-04-800.webp" srcset="assets/img/web/ambiance-lit-petales-roses-04-750.webp 750w, assets/img/web/ambiance-lit-petales-roses-04-800.webp 800w, assets/img/web/ambiance-lit-petales-roses-04-1600.webp 1600w" sizes="(min-width: 900px) 50vw, 100vw" width="1600" height="1067" alt="Un couple en peignoir sur un lit couvert de pétales de roses, balançoire rouge au premier plan" data-i18n-attr="alt:exp.img.petales" loading="lazy" decoding="async"></div>
   </div>
 </section>
 <section class="section" id="composer" aria-labelledby="composer-title" style="padding-top:0">
@@ -107,7 +128,7 @@
         <div class="field"><label for="c-note" data-i18n="compose.note.l">Un mot à ajouter (facultatif)</label><textarea id="c-note" rows="3"></textarea></div>
       </form>
       <div class="letter" aria-labelledby="letter-title">
-        <img class="letter__mono" src="assets/img/logo-monogramme-or.png" width="40" height="40" alt="">
+        <img class="letter__mono" src="assets/img/web/monogramme-96.webp" width="40" height="40" alt="">
         <h3 class="visually-hidden" id="letter-title" data-i18n="compose.letter">Votre message</h3>
         <pre id="letter-text" aria-live="polite"></pre>
         <div class="btn-row" style="margin-top:0">
@@ -189,7 +210,7 @@
       </div>
       <div>
         <h2 data-i18n="ft.explore">Explorer</h2>
-        <ul><li><a href="index.html"><span data-i18n="nav.home">Accueil</span></a></li><li><a href="chambres.html"><span data-i18n="nav.chambres">Chambres</span></a></li><li><a href="spa.html"><span data-i18n="nav.spa">Spa</span></a></li><li><a href="restaurant.html"><span data-i18n="nav.restaurant">Restaurant & bar</span></a></li><li><a href="experiences.html"><span data-i18n="nav.experiences">Expériences</span></a></li><li><a href="infos.html"><span data-i18n="nav.infos">Infos pratiques</span></a></li></ul>
+        <ul><li><a href="index.html"><span data-i18n="nav.home">Accueil</span></a></li><li><a href="chambres.html"><span data-i18n="nav.chambres">Chambres</span></a></li><li><a href="spa.html"><span data-i18n="nav.spa">Spa</span></a></li><li><a href="restaurant.html"><span data-i18n="nav.restaurant">Restaurant & bar</span></a></li><li><a href="experiences.html"><span data-i18n="nav.experiences">Expériences</span></a></li><li class="ft__sub"><a href="demande-en-mariage.html"><span data-i18n="nav.demande">Demande en mariage</span></a></li><li class="ft__sub"><a href="nuit-de-noces.html"><span data-i18n="nav.noces">Nuit de noces</span></a></li><li class="ft__sub"><a href="escapade.html"><span data-i18n="nav.escapade">Escapade romantique</span></a></li><li><a href="infos.html"><span data-i18n="nav.infos">Infos pratiques</span></a></li></ul>
       </div>
       <div>
         <h2 data-i18n="ft.alsobook">Réserver aussi</h2>

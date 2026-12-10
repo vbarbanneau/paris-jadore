@@ -1,21 +1,17 @@
-/* Paris j'Adore, concept : langue, en-tête, menu, réservation, bandeau, révélations, lueur du hero. */
+/* Paris j'Adore, concept : en-tête, menu, réservation, bandeau, révélations. La langue vient de <html lang> ; les textes produits ici viennent du dictionnaire PJA_T (assets/js/textes.<langue>.js, généré par scripts/construire.mjs). */
 (function () {
   'use strict';
 
-  var EN = window.PJA_EN || {};
-  var STR = window.PJA_STR || { fr: {}, en: {} };
+  var T = window.PJA_T || {};
   var store = {
     get: function (k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } },
     set: function (k, v) { try { window.localStorage.setItem(k, v); } catch (e) { /* stockage indisponible */ } }
   };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var params = new URLSearchParams(window.location.search);
-  var lang = params.get('lang') === 'en' || params.get('lang') === 'fr' ? params.get('lang') : (store.get('pja-lang') === 'en' ? 'en' : 'fr');
-  var frText = new WeakMap();
-  var frAttr = new WeakMap();
+  var lang = document.documentElement.lang || 'fr';
 
   function t(key, vars) {
-    var s = (STR[lang] && STR[lang][key] != null) ? STR[lang][key] : (STR.fr[key] != null ? STR.fr[key] : key);
+    var s = T[key] != null ? T[key] : key;
     if (vars) Object.keys(vars).forEach(function (k) { s = s.split('{' + k + '}').join(vars[k]); });
     return s;
   }
@@ -35,51 +31,11 @@
   }
 
   var PJA = window.PJA = {
-    get lang() { return lang; },
+    lang: lang,
     t: t, store: store, reduce: reduce, iso: iso, addDays: addDays, fromIso: fromIso,
     dates: function () { return { start: '', end: '' }; },
     openBooking: function () {}
   };
-
-  /* ---------- Langue ---------- */
-  function applyLang(next) {
-    lang = next;
-    document.documentElement.lang = lang;
-    document.querySelectorAll('[data-i18n]').forEach(function (el) {
-      var key = el.getAttribute('data-i18n');
-      if (!frText.has(el)) frText.set(el, el.innerHTML);
-      var html = lang === 'en' ? EN[key] : frText.get(el);
-      if (html != null && el.innerHTML !== html) {
-        el.innerHTML = html;
-        el.querySelectorAll('.reveal').forEach(function (n) { n.classList.add('is-in'); });
-      }
-    });
-    document.querySelectorAll('[data-i18n-attr]').forEach(function (el) {
-      var spec = el.getAttribute('data-i18n-attr').split('|');
-      if (!frAttr.has(el)) {
-        var o = {};
-        spec.forEach(function (p) { var a = p.slice(0, p.indexOf(':')); o[a] = el.getAttribute(a); });
-        frAttr.set(el, o);
-      }
-      var fr = frAttr.get(el);
-      spec.forEach(function (p) {
-        var i = p.indexOf(':');
-        var a = p.slice(0, i), key = p.slice(i + 1);
-        var v = lang === 'en' ? EN[key] : fr[a];
-        if (v != null) el.setAttribute(a, v);
-      });
-    });
-    var btn = document.getElementById('lang');
-    if (btn) {
-      btn.textContent = t('lang.label');
-      btn.setAttribute('aria-label', t('lang.switch'));
-      btn.setAttribute('lang', lang === 'fr' ? 'en' : 'fr');
-    }
-    var mewsLang = document.querySelector('#book input[name="language"]');
-    if (mewsLang) mewsLang.value = lang === 'en' ? 'en-US' : 'fr-FR';
-    store.set('pja-lang', lang);
-    document.dispatchEvent(new CustomEvent('pja:lang', { detail: { lang: lang } }));
-  }
 
   /* ---------- En-tête ---------- */
   function initHeader() {
@@ -160,12 +116,14 @@
 
     function url() {
       var u = new URL(form.action);
-      u.searchParams.set('language', lang === 'en' ? 'en-US' : 'fr-FR');
+      var l = form.querySelector('[name="language"]');
+      u.searchParams.set('language', l ? l.value : 'fr-FR');
       u.searchParams.set('currency', 'EUR');
       u.searchParams.set('mewsAdultCount', '2');
       if (s.value && e.value && e.value > s.value) {
         u.searchParams.set('mewsStart', s.value);
         u.searchParams.set('mewsEnd', e.value);
+        u.searchParams.set('mewsRoute', 'rooms'); // avec les dates : le moteur affiche directement les chambres
       }
       return u.toString();
     }
@@ -209,51 +167,12 @@
     items.forEach(function (n) { io.observe(n); });
   }
 
-  /* ---------- Lueur qui suit le geste sur le hero ---------- */
-  function initGlow() {
-    var hero = document.getElementById('hero');
-    var lit = hero && hero.querySelector('.hero__lit');
-    if (!lit) return;
-    var x = 38, y = 62, tx = 38, ty = 62, visible = true, raf = 0, t0 = performance.now();
-    function frame(now) {
-      raf = 0;
-      x += (tx - x) * 0.08;
-      y += (ty - y) * 0.08;
-      var flicker = reduce.matches ? 0 : Math.sin(now / 420) * 0.6 + Math.sin(now / 157 + 1.3) * 0.35;
-      lit.style.setProperty('--x', x.toFixed(2) + '%');
-      lit.style.setProperty('--y', y.toFixed(2) + '%');
-      lit.style.setProperty('--r', (34 + flicker).toFixed(2) + 'vmax');
-      if (visible && !reduce.matches) raf = requestAnimationFrame(frame);
-    }
-    function move(ev) {
-      var r = hero.getBoundingClientRect();
-      tx = ((ev.clientX - r.left) / r.width) * 100;
-      ty = ((ev.clientY - r.top) / r.height) * 100;
-      if (reduce.matches) { x = tx; y = ty; frame(t0); }
-      else if (!raf) raf = requestAnimationFrame(frame);
-    }
-    hero.addEventListener('pointermove', move, { passive: true });
-    hero.addEventListener('pointerdown', move, { passive: true });
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (en) {
-        visible = en[0].isIntersecting;
-        if (visible && !raf && !reduce.matches) raf = requestAnimationFrame(frame);
-      }).observe(hero);
-    }
-    frame(t0);
-  }
-
   function init() {
-    document.getElementById('lang') && document.getElementById('lang').addEventListener('click', function () {
-      applyLang(lang === 'fr' ? 'en' : 'fr');
-    });
     initHeader();
     initMenu();
     initConcept();
     initBooking();
     initReveal();
-    initGlow();
-    applyLang(lang);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

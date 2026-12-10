@@ -1,0 +1,74 @@
+# Paris j'Adore : .htaccess du lancement (Apache mutualisé OVH).
+# Fichier produit par `node scripts/construire.mjs --lancement` à partir de lancement/htaccess.
+# Les deux repères @@…@@ ci-dessous sont remplacés par le script : ne pas les retirer.
+
+Options -Indexes
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# 1. Anciennes adresses du site officiel vers les nouvelles pages (301, une seule étape).
+#    Liste source : lancement/redirections.txt
+# @@REDIRECTIONS@@
+
+# 2. Une seule adresse par page : https, www, et l'accueil sans index.html.
+RewriteCond %{THE_REQUEST} \s/(.*/)?index\.html[\s?] [NC]
+RewriteRule ^(.*/)?index\.html$ https://www.hotelparisjadore.com/$1 [R=301,L]
+RewriteCond %{HTTP_HOST} !^www\.hotelparisjadore\.com$ [NC,OR]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://www.hotelparisjadore.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# 3. En-têtes de sécurité.
+#    HSTS commence court (5 minutes) : le passer à 31536000 une fois le site vérifié en https.
+#    La CSP autorise uniquement ce que le site charge (ses propres fichiers, la réservation Mews).
+#    Si un outil de mesure ou de consentement est ajouté un jour, élargir script-src, connect-src
+#    et img-src pour lui, et seulement pour lui.
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=300"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' @@EMPREINTES_SCRIPTS@@; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self' https://app.mews.com; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; upgrade-insecure-requests"
+</IfModule>
+
+# 4. Cache long pour les images et les polices (on ne remplace jamais un fichier : on en ajoute un autre
+#    sous un autre nom) ; un jour pour le CSS et le JavaScript, qui gardent leur nom d'une version à l'autre ;
+#    les pages se revalident à chaque visite.
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresDefault "access plus 0 seconds"
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/jpeg "access plus 1 year"
+ExpiresByType image/svg+xml "access plus 1 year"
+ExpiresByType image/x-icon "access plus 1 year"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType text/css "access plus 1 day"
+ExpiresByType application/javascript "access plus 1 day"
+ExpiresByType text/javascript "access plus 1 day"
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "\.(webp|png|jpe?g|svg|ico|woff2)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+<FilesMatch "\.(css|js)$">
+Header set Cache-Control "public, max-age=86400"
+</FilesMatch>
+<FilesMatch "\.(html|xml|txt)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
+
+# 5. Compression (le site compressé pèse environ trois fois moins).
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/javascript text/javascript application/json application/ld+json image/svg+xml
+</IfModule>
+<IfModule mod_mime.c>
+AddType font/woff2 .woff2
+AddType image/webp .webp
+AddType application/javascript .js
+</IfModule>

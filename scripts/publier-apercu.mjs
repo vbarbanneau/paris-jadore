@@ -31,7 +31,7 @@ const origine = lire(["remote", "get-url", "origin"]);
 const version = lire(["rev-parse", "--short", "HEAD"]);
 
 // 1. Copie du site en clair, sans les fichiers de travail.
-const exclus = new Set([".git", ".gitignore", ".gitattributes", ".staticrypt.json", "README.md", "_apercu", "_briefs", "_captures", "node_modules", "scripts"]);
+const exclus = new Set([".git", ".gitignore", ".gitattributes", ".staticrypt.json", "README.md", "_apercu", "_briefs", "_captures", "node_modules", "scripts", "lancement", "_lancement", "langues", "langues.json"]);
 rmSync(travail, { recursive: true, force: true });
 mkdirSync(clair, { recursive: true });
 for (const nom of readdirSync(racine)) {

@@ -52,5 +52,4 @@
     if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) show(index + (dx < 0 ? 1 : -1));
   });
   stage.addEventListener('pointercancel', function () { x0 = null; });
-  document.addEventListener('pja:lang', function () { if (dlg.open) { var t = btns[index].querySelector('img').alt; img.alt = t; cap.textContent = t; } });
 })();

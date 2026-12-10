@@ -1,0 +1,121 @@
+# Anciennes adresses du site officiel : ancienne adresse, nouvelle adresse, remarque.
+# Source : page-sitemap.xml et e-landing-page-sitemap.xml du site actuel (113 adresses de pages et 2 pages d'atterrissage ; l'accueil reste en place).
+# Une redirection permanente (301) est écrite dans le .htaccess du lancement par `node scripts/construire.mjs --lancement`.
+# Les pages coréenne et russe ne sont pas encore traduites : elles pointent vers la page anglaise équivalente.
+# Quand une langue s'active, remplacer ses lignes par la page de la langue (/ko/…).
+# Les adresses de la maquette gardent le suffixe .html.
+
+/avis-clients/                                /                                   # pas de page d'avis sur le site : accueil
+/bar/                                         /restaurant.html                    # le bar est dans la page Restaurant
+/box/                                         /experiences.html#cadeaux           # Love Box et cadeaux
+/brochure/                                    /experiences.html#evenements        # brochure des événements
+/carrieres/                                   /infos.html#contact                 # pas de page recrutement : contacts
+/chambre-bain-de-minuit/                      /chambre-bain-de-minuit.html
+/chambre-boudoir/                             /chambre-boudoir.html
+/chambre-elegante/                            /chambre-elegante.html
+/chambre-executive-passion/                   /chambre-executive-passion.html
+/chambre-extravagante/                        /chambre-extravagante.html
+/chambre-passion/                             /chambre-passion.html
+/chambre-precieuse/                           /chambre-precieuse.html
+/chambre-sublime/                             /chambre-sublime.html
+/chambres-avec-jacuzzi-privatif/              /chambres.html                      # page SEO : les huit décors
+/chambres/                                    /chambres.html
+/conciergerie/                                /experiences.html                   # services et attentions
+/conditions-generales-de-vente/               /infos.html#faq                     # page juridique à créer avant le lancement (voir LANCEMENT.md)
+/contact-hotel/                               /infos.html#contact
+/contact-restaurant/                          /restaurant.html
+/contact-spa/                                 /spa.html
+/contact/                                     /infos.html#contact
+/domotique/                                   /#domotique                         # la domotique est une section de l'accueil
+/en/5-star-hotel-paris/                       /en/                                # accueil
+/en/acces/                                    /en/infos.html#acces
+/en/avis-clients/                             /en/
+/en/bar/                                      /en/restaurant.html
+/en/booking/                                  /en/#book
+/en/chambre-bain-de-minuit/                   /en/chambre-bain-de-minuit.html
+/en/chambre-boudoir/                          /en/chambre-boudoir.html
+/en/chambre-elegante/                         /en/chambre-elegante.html
+/en/chambre-executive-passion/                /en/chambre-executive-passion.html
+/en/chambre-extravagante/                     /en/chambre-extravagante.html
+/en/chambre-passion/                          /en/chambre-passion.html
+/en/chambre-precieuse/                        /en/chambre-precieuse.html
+/en/chambre-sublime/                          /en/chambre-sublime.html
+/en/chambres/                                 /en/chambres.html
+/en/contact-agency/                           /en/infos.html#contact
+/en/contact-hotel-en/                         /en/infos.html#contact
+/en/contact-restaurant-en/                    /en/restaurant.html
+/en/contact-spa-en/                           /en/spa.html
+/en/domotique/                                /en/#domotique
+/en/event/                                    /en/experiences.html#evenements
+/en/experience/                               /en/experiences.html
+/en/home/                                     /en/
+/en/menu-event/                               /en/experiences.html#evenements
+/en/message-contact-agency/                   /en/infos.html#contact
+/en/photo-event/                              /en/experiences.html#evenements
+/en/photos/                                   /en/chambres.html
+/en/qr-code/                                  /en/
+/en/restaurant/                               /en/restaurant.html
+/en/romantic-hotel-in-paris/                  /en/escapade.html                   # page SEO : escapade romantique
+/en/romantic-restaurant-paris/                /en/restaurant.html
+/en/romantic-weekend-paris-with-jacuzzi/      /en/escapade.html                   # page SEO : escapade
+/en/room-with-private-jacuzzi/                /en/chambres.html                   # page SEO : les huit décors
+/en/rooms/                                    /en/chambres.html
+/en/spa/                                      /en/spa.html
+/en/vip/                                      /en/experiences.html
+/evenement-photos/                            /experiences.html#evenements
+/evenement/                                   /experiences.html#evenements
+/evenements-hotel-restaurant-spa/             /experiences.html#evenements
+/hotel-5-etoiles-paris/                       /                                   # page SEO : accueil
+/hotel-coquin-paris/                          /escapade.html                      # page SEO : escapade
+/hotel-romantique-paris/                      /escapade.html                      # page SEO : escapade romantique
+/ko/chambre-bain-de-minuit/                   /en/chambre-bain-de-minuit.html     # ko inactive : page anglaise équivalente
+/ko/chambre-boudoir/                          /en/chambre-boudoir.html            # ko inactive : page anglaise équivalente
+/ko/chambre-elegante/                         /en/chambre-elegante.html           # ko inactive : page anglaise équivalente
+/ko/chambre-executive-passion/                /en/chambre-executive-passion.html  # ko inactive : page anglaise équivalente
+/ko/chambre-extravagante/                     /en/chambre-extravagante.html       # ko inactive : page anglaise équivalente
+/ko/chambre-passion/                          /en/chambre-passion.html            # ko inactive : page anglaise équivalente
+/ko/chambre-precieuse/                        /en/chambre-precieuse.html          # ko inactive : page anglaise équivalente
+/ko/chambre-sublime/                          /en/chambre-sublime.html            # ko inactive : page anglaise équivalente
+/ko/chambres/                                 /en/chambres.html                   # ko inactive : page anglaise équivalente
+/ko/conciergerie/                             /en/experiences.html                # ko inactive : page anglaise équivalente
+/ko/contact/                                  /en/infos.html#contact              # ko inactive : page anglaise équivalente
+/ko/domotique/                                /en/#domotique                      # ko inactive : page anglaise équivalente
+/ko/home/                                     /en/                                # ko inactive : page anglaise équivalente
+/ko/photo-event-ko/                           /en/experiences.html#evenements     # ko inactive : page anglaise équivalente
+/ko/photos/                                   /en/chambres.html                   # ko inactive : page anglaise équivalente
+/ko/restaurant/                               /en/restaurant.html                 # ko inactive : page anglaise équivalente
+/ko/spa/                                      /en/spa.html                        # ko inactive : page anglaise équivalente
+/mentions-legales/                            /infos.html#contact                 # page juridique à créer avant le lancement (voir LANCEMENT.md)
+/noel-st-sylvestre/                           /restaurant.html#fetes              # menus des fêtes
+/photos/                                      /chambres.html                      # photos des décors
+/politique-de-confidentialite/                /infos.html#contact                 # page juridique à créer avant le lancement (voir LANCEMENT.md)
+/presse/                                      /infos.html#contact                 # pas de page presse
+/qr-code/                                     /
+/rdvfrance2024-toulouse/                      /experiences.html#evenements        # événement passé
+/reservation-spa/                             /spa.html
+/reservation/                                 /#book                              # formulaire de réservation de l'accueil
+/reservations-restaurant/                     /restaurant.html
+/restaurant-romantique-paris/                 /restaurant.html                    # page SEO : restaurant
+/restaurant/                                  /restaurant.html
+/ru/chambre-bain-de-minuit/                   /en/chambre-bain-de-minuit.html     # ru inactive : page anglaise équivalente
+/ru/chambre-boudoir/                          /en/chambre-boudoir.html            # ru inactive : page anglaise équivalente
+/ru/chambre-elegante/                         /en/chambre-elegante.html           # ru inactive : page anglaise équivalente
+/ru/chambre-executive-passion/                /en/chambre-executive-passion.html  # ru inactive : page anglaise équivalente
+/ru/chambre-extravagante/                     /en/chambre-extravagante.html       # ru inactive : page anglaise équivalente
+/ru/chambre-passion/                          /en/chambre-passion.html            # ru inactive : page anglaise équivalente
+/ru/chambre-precieuse/                        /en/chambre-precieuse.html          # ru inactive : page anglaise équivalente
+/ru/chambre-sublime/                          /en/chambre-sublime.html            # ru inactive : page anglaise équivalente
+/ru/chambres/                                 /en/chambres.html                   # ru inactive : page anglaise équivalente
+/ru/conciergerie/                             /en/experiences.html                # ru inactive : page anglaise équivalente
+/ru/contact/                                  /en/infos.html#contact              # ru inactive : page anglaise équivalente
+/ru/domotique/                                /en/#domotique                      # ru inactive : page anglaise équivalente
+/ru/home/                                     /en/                                # ru inactive : page anglaise équivalente
+/ru/photo-event-ru/                           /en/experiences.html#evenements     # ru inactive : page anglaise équivalente
+/ru/photos/                                   /en/chambres.html                   # ru inactive : page anglaise équivalente
+/ru/restaurant/                               /en/restaurant.html                 # ru inactive : page anglaise équivalente
+/ru/spa/                                      /en/spa.html                        # ru inactive : page anglaise équivalente
+/salondumariage2023/                          /experiences.html#evenements        # événement passé
+/salondumariage2023/inscription/              /experiences.html#evenements        # événement passé
+/sejour-vip/                                  /experiences.html                   # séjour VIP : expériences
+/spa/                                         /spa.html
+/week-end-en-amoureux-avec-jacuzzi-privatif/  /escapade.html                      # page SEO : escapade
