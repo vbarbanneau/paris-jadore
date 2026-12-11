@@ -141,6 +141,12 @@ p { margin: 0 0 1em; }
   font-size: .9375rem; color-scheme: dark;
 }
 .book input[type="date"]:focus-visible { border-color: var(--gold); }
+@media (max-width: 479px) { /* téléphone : la date entière tient ; l'icône, invisible, couvre le champ et ouvre le calendrier */
+  .book input[type="date"] { position: relative; padding-inline: .3rem; }
+  .book input[type="date"]::-webkit-calendar-picker-indicator { position: absolute; inset: 0; width: auto; height: auto; margin: 0; padding: 0; opacity: 0; }
+  .book .book__go { padding-inline: .7rem; }
+  @media (max-width: 359px) { .book input[type="date"] { font-size: .75rem; } }
+}
 .book__guests { display: none; }
 .book__go { min-height: 48px; flex-direction: column; line-height: 1.1; padding: .35rem 1rem; }
 .book__go small { font-size: .625rem; letter-spacing: .14em; text-transform: uppercase; opacity: .8; font-weight: 500; }
